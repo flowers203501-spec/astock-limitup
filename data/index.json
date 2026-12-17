@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:22:29+08:00",
+ "updated": "2026-12-17T22:37:08+08:00",
  "days": [
   {
    "date": "2026-08-31",
@@ -1075,19 +1075,19 @@
   },
   {
    "date": "2026-12-17",
-   "limit_up": 32,
-   "broken": 21,
-   "limit_down": 25,
-   "seal_rate": 60.38,
-   "broken_rate": 39.62,
-   "first_board": 27,
-   "multi_board": 5,
-   "one_word": 0,
-   "max_boards": 3,
-   "prev_limit_up": 40,
-   "promoted": 5,
-   "promotion_rate": 12.5,
-   "prev_avg_pct": 0.44
+   "limit_up": 48,
+   "broken": 27,
+   "limit_down": 8,
+   "seal_rate": 64.0,
+   "broken_rate": 36.0,
+   "first_board": 40,
+   "multi_board": 8,
+   "one_word": 2,
+   "max_boards": 4,
+   "prev_limit_up": 32,
+   "promoted": 8,
+   "promotion_rate": 25.0,
+   "prev_avg_pct": 2.84
   }
  ]
 }
