@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:37:08+08:00",
+ "updated": "2026-12-18T22:23:10+08:00",
  "days": [
   {
    "date": "2026-08-31",
@@ -1088,6 +1088,22 @@
    "promoted": 8,
    "promotion_rate": 25.0,
    "prev_avg_pct": 2.84
+  },
+  {
+   "date": "2026-12-18",
+   "limit_up": 50,
+   "broken": 17,
+   "limit_down": 12,
+   "seal_rate": 74.63,
+   "broken_rate": 25.37,
+   "first_board": 40,
+   "multi_board": 10,
+   "one_word": 2,
+   "max_boards": 3,
+   "prev_limit_up": 48,
+   "promoted": 10,
+   "promotion_rate": 20.83,
+   "prev_avg_pct": 1.71
   }
  ]
 }
